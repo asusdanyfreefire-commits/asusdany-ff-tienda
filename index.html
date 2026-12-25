@@ -1,1 +1,170 @@
 
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#11112e">
+<title>AsusDany FF 🇨🇺 | Recargas</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#0b0b20;
+ color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ background:linear-gradient(120deg,#24105e,#1747a8);
+ padding:24px 18px;
+ border-bottom:2px solid #7954ff;
+}
+.logo{font-size:25px;font-weight:bold}
+.logo span{color:#a995ff}
+header p{color:#d4d0ff;margin-bottom:0}
+main{padding:18px;max-width:700px;margin:auto}
+.hero{
+ background:linear-gradient(135deg,#5426b8,#1747a8);
+ border-radius:20px;
+ padding:25px 20px;
+ margin-bottom:25px;
+}
+.hero h1{font-size:28px;margin:0 0 10px}
+.hero p{color:#e2ddff;line-height:1.5}
+h2{font-size:21px;margin-top:28px}
+.games,.packages{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:12px;
+}
+.game,.package{
+ background:#191936;
+ border:1px solid #38316d;
+ border-radius:15px;
+ padding:17px 12px;
+ text-align:center;
+}
+.game .emoji{font-size:35px}
+.game strong{display:block;margin-top:8px}
+.package strong{display:block;font-size:19px;color:#b8a4ff}
+.package p{font-size:13px;color:#c8c4e2}
+button{
+ background:linear-gradient(100deg,#7545ec,#2675ed);
+ color:white;border:0;border-radius:12px;
+ padding:12px;font-size:15px;font-weight:bold;
+ width:100%;cursor:pointer;
+}
+.contact{
+ margin-top:25px;
+ background:#142d32;
+ border:1px solid #1b9e82;
+ border-radius:16px;
+ padding:20px;
+ text-align:center;
+}
+.contact p{color:#c5d9d6}
+footer{
+ text-align:center;padding:25px 10px;
+ color:#aaa6c9;font-size:12px;
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">👑 AsusDany <span>FF 🇨🇺</span></div>
+ <p>Tu tienda gamer de confianza 💎</p>
+</header>
+
+<main>
+ <section class="hero">
+  <h1>¡Recarga tus juegos favoritos! 💎</h1>
+  <p>Diamantes, ofertas y recargas.
+  Atención personalizada por WhatsApp.</p>
+  <button onclick="contactar('Hola AsusDany FF, quiero información sobre las recargas.')">
+   CONSULTAR OFERTAS
+  </button>
+ </section>
+
+ <h2>🎮 Nuestros juegos</h2>
+ <section class="games">
+  <div class="game">
+   <div class="emoji">🔥</div>
+   <strong>Free Fire</strong>
+   <p>Diamantes</p>
+  </div>
+  <div class="game">
+   <div class="emoji">⚔️</div>
+   <strong>Mobile Legends</strong>
+   <p>Recargas</p>
+  </div>
+  <div class="game">
+   <div class="emoji">🎯</div>
+   <strong>PUBG Mobile</strong>
+   <p>Recargas</p>
+  </div>
+  <div class="game">
+   <div class="emoji">🎮</div>
+   <strong>Roblox</strong>
+   <p>Recargas</p>
+  </div>
+ </section>
+
+ <h2>💎 Diamantes Free Fire</h2>
+ <section class="packages">
+  <div class="package">
+   <strong>100 💎</strong>
+   <p>Consultar precio</p>
+   <button onclick="contactar('Quiero 100 diamantes de Free Fire. ¿Cuál es el precio?')">Comprar</button>
+  </div>
+  <div class="package">
+   <strong>310 💎</strong>
+   <p>Consultar precio</p>
+   <button onclick="contactar('Quiero 310 diamantes de Free Fire. ¿Cuál es el precio?')">Comprar</button>
+  </div>
+  <div class="package">
+   <strong>520 💎</strong>
+   <p>Consultar precio</p>
+   <button onclick="contactar('Quiero 520 diamantes de Free Fire. ¿Cuál es el precio?')">Comprar</button>
+  </div>
+  <div class="package">
+   <strong>1060 💎</strong>
+   <p>Consultar precio</p>
+   <button onclick="contactar('Quiero 1060 diamantes de Free Fire. ¿Cuál es el precio?')">Comprar</button>
+  </div>
+  <div class="package">
+   <strong>2180 💎</strong>
+   <p>Consultar precio</p>
+   <button onclick="contactar('Quiero 2180 diamantes de Free Fire. ¿Cuál es el precio?')">Comprar</button>
+  </div>
+  <div class="package">
+   <strong>5600 💎</strong>
+   <p>Consultar precio</p>
+   <button onclick="contactar('Quiero 5600 diamantes de Free Fire. ¿Cuál es el precio?')">Comprar</button>
+  </div>
+ </section>
+
+ <section class="contact">
+  <h2>📲 ¿Necesitas una recarga?</h2>
+  <p>Escríbenos directamente. ¡Estamos para ayudarte!</p>
+  <button onclick="contactar('Hola AsusDany FF 🇨🇺, quiero realizar una recarga.')">
+   CONTACTAR POR WHATSAPP
+  </button>
+ </section>
+</main>
+
+<footer>
+ © 2026 AsusDany FF 🇨🇺
+<br>Tu tienda gamer 💜💙
+</footer>
+
+<script>
+function contactar(mensaje){
+ const numero="5359266116";
+ const url="https://wa.me/"+numero+
+ "?text="+encodeURIComponent(mensaje);
+ window.open(url,"_blank");
+}
+</script>
+</body>
+</html>
